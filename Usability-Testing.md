@@ -1,6 +1,6 @@
 # Usability Testing
 
-In late May 2022, I conducted in-person usability testing with one user and later showed the app to my client. I utilized the UX Design and Research methods of usability testing, critical incident technique, and Likert scales for confidence metrics. 
+In late May 2022, I (Arica Conrad) conducted in-person usability testing with one user and later showed the app to my client. I utilized the UX Design and Research methods of usability testing, critical incident technique, and Likert scales for confidence metrics. 
 
 The overall impressions of the app were favorable. They thought the app generally had clear navigation, helpful tutorials, and promising accessibility features.
 
